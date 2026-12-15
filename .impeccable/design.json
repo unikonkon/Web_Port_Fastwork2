@@ -1,0 +1,799 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-15T06:06:22+00:00",
+  "title": "Design System: MITI",
+  "extensions": {
+    "colorMeta": {
+      "hazard": {
+        "role": "primary",
+        "displayName": "Hazard Yellow",
+        "canonical": "#ffc21a",
+        "tonalRamp": [
+          "oklch(15% 0.042 85)",
+          "oklch(26% 0.087 85)",
+          "oklch(38% 0.134 85)",
+          "oklch(49% 0.169 85)",
+          "oklch(61% 0.169 85)",
+          "oklch(72% 0.134 85)",
+          "oklch(84% 0.087 85)",
+          "oklch(95% 0.042 85)"
+        ]
+      },
+      "hazard-ink": {
+        "role": "primary",
+        "displayName": "Hazard Ink",
+        "canonical": "#17120c",
+        "tonalRamp": [
+          "oklch(15% 0.004 72)",
+          "oklch(26% 0.007 72)",
+          "oklch(38% 0.011 72)",
+          "oklch(49% 0.014 72)",
+          "oklch(61% 0.014 72)",
+          "oklch(72% 0.011 72)",
+          "oklch(84% 0.007 72)",
+          "oklch(95% 0.004 72)"
+        ]
+      },
+      "accent-launch": {
+        "role": "secondary",
+        "displayName": "Apricot Flare",
+        "canonical": "#ffb347",
+        "tonalRamp": [
+          "oklch(15% 0.037 72)",
+          "oklch(26% 0.076 72)",
+          "oklch(38% 0.117 72)",
+          "oklch(49% 0.149 72)",
+          "oklch(61% 0.149 72)",
+          "oklch(72% 0.117 72)",
+          "oklch(84% 0.076 72)",
+          "oklch(95% 0.037 72)"
+        ]
+      },
+      "accent-tech": {
+        "role": "secondary",
+        "displayName": "Booster Orange",
+        "canonical": "#ff6a1f",
+        "tonalRamp": [
+          "oklch(15% 0.049 42)",
+          "oklch(26% 0.102 42)",
+          "oklch(38% 0.156 42)",
+          "oklch(49% 0.198 42)",
+          "oklch(61% 0.198 42)",
+          "oklch(72% 0.156 42)",
+          "oklch(84% 0.102 42)",
+          "oklch(95% 0.049 42)"
+        ]
+      },
+      "accent-style": {
+        "role": "secondary",
+        "displayName": "Marigold",
+        "canonical": "#ffd166",
+        "tonalRamp": [
+          "oklch(15% 0.034 86)",
+          "oklch(26% 0.069 86)",
+          "oklch(38% 0.106 86)",
+          "oklch(49% 0.135 86)",
+          "oklch(61% 0.135 86)",
+          "oklch(72% 0.106 86)",
+          "oklch(84% 0.069 86)",
+          "oklch(95% 0.034 86)"
+        ]
+      },
+      "accent-home": {
+        "role": "secondary",
+        "displayName": "Lagoon Teal",
+        "canonical": "#1fb5a8",
+        "tonalRamp": [
+          "oklch(15% 0.029 186)",
+          "oklch(26% 0.060 186)",
+          "oklch(38% 0.093 186)",
+          "oklch(49% 0.117 186)",
+          "oklch(61% 0.117 186)",
+          "oklch(72% 0.093 186)",
+          "oklch(84% 0.060 186)",
+          "oklch(95% 0.029 186)"
+        ]
+      },
+      "accent-taste": {
+        "role": "secondary",
+        "displayName": "Coral Pink",
+        "canonical": "#ff4f7b",
+        "tonalRamp": [
+          "oklch(15% 0.053 10)",
+          "oklch(26% 0.109 10)",
+          "oklch(38% 0.167 10)",
+          "oklch(49% 0.212 10)",
+          "oklch(61% 0.212 10)",
+          "oklch(72% 0.167 10)",
+          "oklch(84% 0.109 10)",
+          "oklch(95% 0.053 10)"
+        ]
+      },
+      "world-ink-launch": {
+        "role": "secondary",
+        "displayName": "Kiln Brown",
+        "canonical": "#8a3d12",
+        "tonalRamp": [
+          "oklch(15% 0.029 45)",
+          "oklch(26% 0.060 45)",
+          "oklch(38% 0.093 45)",
+          "oklch(49% 0.118 45)",
+          "oklch(61% 0.118 45)",
+          "oklch(72% 0.093 45)",
+          "oklch(84% 0.060 45)",
+          "oklch(95% 0.029 45)"
+        ]
+      },
+      "world-ink-tech": {
+        "role": "secondary",
+        "displayName": "Deep Lagoon Ink",
+        "canonical": "#0b5c58",
+        "tonalRamp": [
+          "oklch(15% 0.018 190)",
+          "oklch(26% 0.037 190)",
+          "oklch(38% 0.056 190)",
+          "oklch(49% 0.071 190)",
+          "oklch(61% 0.071 190)",
+          "oklch(72% 0.056 190)",
+          "oklch(84% 0.037 190)",
+          "oklch(95% 0.018 190)"
+        ]
+      },
+      "world-ink-style": {
+        "role": "secondary",
+        "displayName": "Mulberry Ink",
+        "canonical": "#8e1f5c",
+        "tonalRamp": [
+          "oklch(15% 0.039 352)",
+          "oklch(26% 0.080 352)",
+          "oklch(38% 0.123 352)",
+          "oklch(49% 0.156 352)",
+          "oklch(61% 0.156 352)",
+          "oklch(72% 0.123 352)",
+          "oklch(84% 0.080 352)",
+          "oklch(95% 0.039 352)"
+        ]
+      },
+      "world-ink-home": {
+        "role": "secondary",
+        "displayName": "Rust Ink",
+        "canonical": "#9a3a20",
+        "tonalRamp": [
+          "oklch(15% 0.034 36)",
+          "oklch(26% 0.069 36)",
+          "oklch(38% 0.106 36)",
+          "oklch(49% 0.134 36)",
+          "oklch(61% 0.134 36)",
+          "oklch(72% 0.106 36)",
+          "oklch(84% 0.069 36)",
+          "oklch(95% 0.034 36)"
+        ]
+      },
+      "world-ink-taste": {
+        "role": "secondary",
+        "displayName": "Fern Ink",
+        "canonical": "#2f6b26",
+        "tonalRamp": [
+          "oklch(15% 0.030 141)",
+          "oklch(26% 0.061 141)",
+          "oklch(38% 0.094 141)",
+          "oklch(49% 0.120 141)",
+          "oklch(61% 0.120 141)",
+          "oklch(72% 0.094 141)",
+          "oklch(84% 0.061 141)",
+          "oklch(95% 0.030 141)"
+        ]
+      },
+      "sky-launch-top": {
+        "role": "tertiary",
+        "displayName": "Deep Violet Night",
+        "canonical": "#170b33",
+        "tonalRamp": [
+          "oklch(15% 0.019 292)",
+          "oklch(26% 0.038 292)",
+          "oklch(38% 0.059 292)",
+          "oklch(49% 0.075 292)",
+          "oklch(61% 0.075 292)",
+          "oklch(72% 0.059 292)",
+          "oklch(84% 0.038 292)",
+          "oklch(95% 0.019 292)"
+        ]
+      },
+      "sky-launch-mid": {
+        "role": "tertiary",
+        "displayName": "Plum",
+        "canonical": "#6b1d5c",
+        "tonalRamp": [
+          "oklch(15% 0.033 337)",
+          "oklch(26% 0.068 337)",
+          "oklch(38% 0.105 337)",
+          "oklch(49% 0.133 337)",
+          "oklch(61% 0.133 337)",
+          "oklch(72% 0.105 337)",
+          "oklch(84% 0.068 337)",
+          "oklch(95% 0.033 337)"
+        ]
+      },
+      "sky-launch-horizon": {
+        "role": "tertiary",
+        "displayName": "Sunset Coral",
+        "canonical": "#ff7a59",
+        "tonalRamp": [
+          "oklch(15% 0.042 35)",
+          "oklch(26% 0.087 35)",
+          "oklch(38% 0.134 35)",
+          "oklch(49% 0.170 35)",
+          "oklch(61% 0.170 35)",
+          "oklch(72% 0.134 35)",
+          "oklch(84% 0.087 35)",
+          "oklch(95% 0.042 35)"
+        ]
+      },
+      "sky-tech-top": {
+        "role": "tertiary",
+        "displayName": "Abyss Teal",
+        "canonical": "#04262c",
+        "tonalRamp": [
+          "oklch(15% 0.010 212)",
+          "oklch(26% 0.020 212)",
+          "oklch(38% 0.031 212)",
+          "oklch(49% 0.039 212)",
+          "oklch(61% 0.039 212)",
+          "oklch(72% 0.031 212)",
+          "oklch(84% 0.020 212)",
+          "oklch(95% 0.010 212)"
+        ]
+      },
+      "sky-tech-mid": {
+        "role": "tertiary",
+        "displayName": "Deep Lagoon",
+        "canonical": "#0d6b67",
+        "tonalRamp": [
+          "oklch(15% 0.020 190)",
+          "oklch(26% 0.041 190)",
+          "oklch(38% 0.062 190)",
+          "oklch(49% 0.079 190)",
+          "oklch(61% 0.079 190)",
+          "oklch(72% 0.062 190)",
+          "oklch(84% 0.041 190)",
+          "oklch(95% 0.020 190)"
+        ]
+      },
+      "sky-tech-horizon": {
+        "role": "tertiary",
+        "displayName": "Afterburn Orange",
+        "canonical": "#ff9a3c",
+        "tonalRamp": [
+          "oklch(15% 0.040 59)",
+          "oklch(26% 0.082 59)",
+          "oklch(38% 0.125 59)",
+          "oklch(49% 0.159 59)",
+          "oklch(61% 0.159 59)",
+          "oklch(72% 0.125 59)",
+          "oklch(84% 0.082 59)",
+          "oklch(95% 0.040 59)"
+        ]
+      },
+      "sky-style-top": {
+        "role": "tertiary",
+        "displayName": "Night Orchid",
+        "canonical": "#2c0631",
+        "tonalRamp": [
+          "oklch(15% 0.022 323)",
+          "oklch(26% 0.045 323)",
+          "oklch(38% 0.069 323)",
+          "oklch(49% 0.088 323)",
+          "oklch(61% 0.088 323)",
+          "oklch(72% 0.069 323)",
+          "oklch(84% 0.045 323)",
+          "oklch(95% 0.022 323)"
+        ]
+      },
+      "sky-style-mid": {
+        "role": "tertiary",
+        "displayName": "Magenta Rose",
+        "canonical": "#9c2266",
+        "tonalRamp": [
+          "oklch(15% 0.042 352)",
+          "oklch(26% 0.087 352)",
+          "oklch(38% 0.133 352)",
+          "oklch(49% 0.169 352)",
+          "oklch(61% 0.169 352)",
+          "oklch(72% 0.133 352)",
+          "oklch(84% 0.087 352)",
+          "oklch(95% 0.042 352)"
+        ]
+      },
+      "sky-style-horizon": {
+        "role": "tertiary",
+        "displayName": "Blush",
+        "canonical": "#ffb0c4",
+        "tonalRamp": [
+          "oklch(15% 0.024 3)",
+          "oklch(26% 0.049 3)",
+          "oklch(38% 0.075 3)",
+          "oklch(49% 0.095 3)",
+          "oklch(61% 0.095 3)",
+          "oklch(72% 0.075 3)",
+          "oklch(84% 0.049 3)",
+          "oklch(95% 0.024 3)"
+        ]
+      },
+      "sky-home-top": {
+        "role": "tertiary",
+        "displayName": "Dusk Indigo",
+        "canonical": "#231040",
+        "tonalRamp": [
+          "oklch(15% 0.022 297)",
+          "oklch(26% 0.045 297)",
+          "oklch(38% 0.068 297)",
+          "oklch(49% 0.087 297)",
+          "oklch(61% 0.087 297)",
+          "oklch(72% 0.068 297)",
+          "oklch(84% 0.045 297)",
+          "oklch(95% 0.022 297)"
+        ]
+      },
+      "sky-home-mid": {
+        "role": "tertiary",
+        "displayName": "Rust",
+        "canonical": "#b4482b",
+        "tonalRamp": [
+          "oklch(15% 0.037 36)",
+          "oklch(26% 0.076 36)",
+          "oklch(38% 0.116 36)",
+          "oklch(49% 0.147 36)",
+          "oklch(61% 0.147 36)",
+          "oklch(72% 0.116 36)",
+          "oklch(84% 0.076 36)",
+          "oklch(95% 0.037 36)"
+        ]
+      },
+      "sky-home-horizon": {
+        "role": "tertiary",
+        "displayName": "Amber Dusk",
+        "canonical": "#ffc36b",
+        "tonalRamp": [
+          "oklch(15% 0.031 75)",
+          "oklch(26% 0.065 75)",
+          "oklch(38% 0.099 75)",
+          "oklch(49% 0.126 75)",
+          "oklch(61% 0.126 75)",
+          "oklch(72% 0.099 75)",
+          "oklch(84% 0.065 75)",
+          "oklch(95% 0.031 75)"
+        ]
+      },
+      "sky-taste-top": {
+        "role": "tertiary",
+        "displayName": "Kelp Night",
+        "canonical": "#0b2a1c",
+        "tonalRamp": [
+          "oklch(15% 0.011 161)",
+          "oklch(26% 0.023 161)",
+          "oklch(38% 0.036 161)",
+          "oklch(49% 0.045 161)",
+          "oklch(61% 0.045 161)",
+          "oklch(72% 0.036 161)",
+          "oklch(84% 0.023 161)",
+          "oklch(95% 0.011 161)"
+        ]
+      },
+      "sky-taste-mid": {
+        "role": "tertiary",
+        "displayName": "Sea Green",
+        "canonical": "#4a9a3c",
+        "tonalRamp": [
+          "oklch(15% 0.038 141)",
+          "oklch(26% 0.078 141)",
+          "oklch(38% 0.120 141)",
+          "oklch(49% 0.152 141)",
+          "oklch(61% 0.152 141)",
+          "oklch(72% 0.120 141)",
+          "oklch(84% 0.078 141)",
+          "oklch(95% 0.038 141)"
+        ]
+      },
+      "sky-taste-horizon": {
+        "role": "tertiary",
+        "displayName": "Lime Glow",
+        "canonical": "#e2f56b",
+        "tonalRamp": [
+          "oklch(15% 0.041 116)",
+          "oklch(26% 0.084 116)",
+          "oklch(38% 0.129 116)",
+          "oklch(49% 0.163 116)",
+          "oklch(61% 0.163 116)",
+          "oklch(72% 0.129 116)",
+          "oklch(84% 0.084 116)",
+          "oklch(95% 0.041 116)"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Toothed Paper",
+        "canonical": "#f6efe0",
+        "tonalRamp": [
+          "oklch(15% 0.005 86)",
+          "oklch(26% 0.011 86)",
+          "oklch(38% 0.017 86)",
+          "oklch(49% 0.021 86)",
+          "oklch(61% 0.021 86)",
+          "oklch(72% 0.017 86)",
+          "oklch(84% 0.011 86)",
+          "oklch(95% 0.005 86)"
+        ]
+      },
+      "paper-deep": {
+        "role": "neutral",
+        "displayName": "Aged Paper",
+        "canonical": "#ebdfc4",
+        "tonalRamp": [
+          "oklch(15% 0.010 87)",
+          "oklch(26% 0.020 87)",
+          "oklch(38% 0.030 87)",
+          "oklch(49% 0.038 87)",
+          "oklch(61% 0.038 87)",
+          "oklch(72% 0.030 87)",
+          "oklch(84% 0.020 87)",
+          "oklch(95% 0.010 87)"
+        ]
+      },
+      "cream-on-sky": {
+        "role": "neutral",
+        "displayName": "Cream on Sky",
+        "canonical": "#fff6e6",
+        "tonalRamp": [
+          "oklch(15% 0.006 82)",
+          "oklch(26% 0.012 82)",
+          "oklch(38% 0.018 82)",
+          "oklch(49% 0.023 82)",
+          "oklch(61% 0.023 82)",
+          "oklch(72% 0.018 82)",
+          "oklch(84% 0.012 82)",
+          "oklch(95% 0.006 82)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Warm Ink",
+        "canonical": "#1a1410",
+        "tonalRamp": [
+          "oklch(15% 0.003 56)",
+          "oklch(26% 0.006 56)",
+          "oklch(38% 0.010 56)",
+          "oklch(49% 0.013 56)",
+          "oklch(61% 0.013 56)",
+          "oklch(72% 0.010 56)",
+          "oklch(84% 0.006 56)",
+          "oklch(95% 0.003 56)"
+        ]
+      },
+      "ink-2": {
+        "role": "neutral",
+        "displayName": "Ink 2",
+        "canonical": "#4b3e31",
+        "tonalRamp": [
+          "oklch(15% 0.007 67)",
+          "oklch(26% 0.014 67)",
+          "oklch(38% 0.022 67)",
+          "oklch(49% 0.028 67)",
+          "oklch(61% 0.028 67)",
+          "oklch(72% 0.022 67)",
+          "oklch(84% 0.014 67)",
+          "oklch(95% 0.007 67)"
+        ]
+      },
+      "ink-3": {
+        "role": "neutral",
+        "displayName": "Ink 3",
+        "canonical": "#6a5b4b",
+        "tonalRamp": [
+          "oklch(15% 0.008 69)",
+          "oklch(26% 0.016 69)",
+          "oklch(38% 0.025 69)",
+          "oklch(49% 0.031 69)",
+          "oklch(61% 0.031 69)",
+          "oklch(72% 0.025 69)",
+          "oklch(84% 0.016 69)",
+          "oklch(95% 0.008 69)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Latin MITI wordmark (and, at clamp(110px,17vw,260px) / lh 0.8 / -0.04em, travel chapter numerals). Never Thai."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Kanit italic 700 Thai headings: world titles, hero tagline, travel captions, dialog, closing, cart (26–50px), lh 1.35."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Kanit 600 product names (18px card, 22px featured)."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Bai Jamjuree blurbs and descriptions; card summaries 14px/1.6; blurbs max 38ch."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Bai Jamjuree 600–700 buttons, nav chips, status and meta (13–15px)."
+      },
+      "numeral": {
+        "displayName": "Numeral",
+        "purpose": "Unbounded 800 tabular figures: prices (16–24px), series and model codes (11–12px), counts, badge."
+      }
+    },
+    "shadows": [
+      {
+        "name": "lift",
+        "value": "0 22px 44px -22px rgb(12 4 24 / 0.6), 0 6px 14px -6px rgb(12 4 24 / 0.35)",
+        "purpose": "Resting elevation for paper panels, cards, night panels, status capsule."
+      },
+      {
+        "name": "lift-hi",
+        "value": "0 30px 60px -24px rgb(12 4 24 / 0.7), 0 10px 20px -8px rgb(12 4 24 / 0.4)",
+        "purpose": "Hovered cards, toast, product dialog."
+      },
+      {
+        "name": "hazard-glow",
+        "value": "0 10px 22px -12px rgb(255 194 26 / 0.85)",
+        "purpose": "Primary button under-glow; hover 0 16px 28px -12px rgb(255 194 26 / 0.95)."
+      },
+      {
+        "name": "sticker",
+        "value": "0 8px 16px -8px rgb(0 0 0 / 0.55), inset 0 0 0 3px rgb(255 255 255 / 0.35)",
+        "purpose": "Price sticker drop and printed inner rim."
+      },
+      {
+        "name": "cover-title",
+        "value": "0 10px 24px rgb(23 11 51 / 0.45), 0 30px 70px rgb(23 11 51 / 0.35)",
+        "purpose": "Text-shadow lifting the wordmark off the sky."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "All UI transforms: button rise, card lift, dialog, drawer, toast, badge bump."
+      },
+      {
+        "name": "duration-color",
+        "value": "0.2s",
+        "purpose": "Colour and background changes on hover."
+      },
+      {
+        "name": "duration-press",
+        "value": "0.25s",
+        "purpose": "Button rise and glow."
+      },
+      {
+        "name": "duration-lift",
+        "value": "0.35s",
+        "purpose": "Cover card lift and tilt (art 0.45s)."
+      },
+      {
+        "name": "duration-open",
+        "value": "0.45s",
+        "purpose": "Product dialog open-book and toast entry; cart drawer slide 0.4s."
+      },
+      {
+        "name": "badge-bump",
+        "value": "0.6s scale 1 → 1.45 → 1",
+        "purpose": "Cart count acknowledging an add."
+      },
+      {
+        "name": "scene-fade",
+        "value": "0.8s ease",
+        "purpose": "WebGL canvas fade-in once ready."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "animation/transition 0.01ms; pause toggle removes all animation",
+        "purpose": "prefers-reduced-motion and the visitor's pause control."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "rail",
+        "value": "1100px (route rail hidden, worlds stack)"
+      },
+      {
+        "name": "shelf-stagger",
+        "value": "1101px–1700px (three-column shelf, middle column staggered 28px)"
+      },
+      {
+        "name": "header-solid",
+        "value": "800px"
+      },
+      {
+        "name": "header-wrap",
+        "value": "760px (header wraps; status capsule hidden, motion toggle moves into header)"
+      },
+      {
+        "name": "shelf-two-up",
+        "value": "600px"
+      },
+      {
+        "name": "narrow",
+        "value": "380px"
+      }
+    ],
+    "textures": [
+      {
+        "name": "tooth",
+        "value": "SVG feTurbulence fractalNoise baseFrequency 1.1, 2 octaves, warm brown at 9% alpha, 160px tile",
+        "purpose": "Paper grain layered under every reading panel."
+      },
+      {
+        "name": "sky-grain",
+        "value": "SVG fractalNoise baseFrequency 0.9, white, 180px tile, opacity 0.16, overlay blend",
+        "purpose": "Airbrush grain over the fixed sky; off on software rendering."
+      },
+      {
+        "name": "hazard-stripe",
+        "value": "repeating-linear-gradient(-45deg, #ffc21a 0 10px, #17120c 10px 20px); 3D: 256×32 canvas diagonal",
+        "purpose": "Action and travel livery: drawer edge, route rail (vertical 8/4px), portal rings, ship band."
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Hazard-yellow action button: add to cart, open cart. Stripes wash in on hover.",
+      "html": "<button class=\"ds-btn-primary\" type=\"button\">ใส่ตะกร้า</button>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 46px; padding: 10px 22px; border-radius: 6px; border: 2px solid var(--hazard-ink, #17120c); background: var(--hazard, #ffc21a); color: var(--hazard-ink, #17120c); font-family: var(--f-body, 'Bai Jamjuree'), var(--f-heading, Kanit), sans-serif; font-weight: 700; font-size: 15px; line-height: 1.2; cursor: pointer; box-shadow: 0 10px 22px -12px rgb(255 194 26 / 0.85); transition: transform 0.25s var(--ease-out, cubic-bezier(0.16, 1, 0.3, 1)), background-color 0.2s, box-shadow 0.25s var(--ease-out, cubic-bezier(0.16, 1, 0.3, 1)); } .ds-btn-primary:hover { transform: translateY(-2px); background: repeating-linear-gradient(-45deg, transparent 0 10px, rgb(23 18 12 / 0.09) 10px 20px), var(--hazard, #ffc21a); box-shadow: 0 16px 28px -12px rgb(255 194 26 / 0.95); } .ds-btn-primary:active { transform: translateY(0); } .ds-btn-primary:focus-visible { outline: 3px solid var(--hazard, #ffc21a); outline-offset: 3px; } .ds-btn-primary:disabled { background: var(--paper-deep, #ebdfc4); color: var(--ink-3, #6a5b4b); border-color: var(--ink-3, #6a5b4b); box-shadow: none; cursor: not-allowed; transform: none; }"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Ink-stroked button for secondary actions on paper; inverts to ink on hover.",
+      "html": "<div class=\"ds-paper-bg\"><button class=\"ds-btn-secondary\" type=\"button\">กลับท่าออก</button></div>",
+      "css": ".ds-paper-bg { padding: 20px; background: var(--paper, #f6efe0); border-radius: 18px; } .ds-btn-secondary { display: inline-flex; align-items: center; justify-content: center; min-height: 46px; padding: 10px 22px; border-radius: 6px; border: 2px solid var(--ink, #1a1410); background: transparent; color: var(--ink, #1a1410); font-family: var(--f-body, 'Bai Jamjuree'), var(--f-heading, Kanit), sans-serif; font-weight: 700; font-size: 15px; line-height: 1.2; cursor: pointer; transition: background-color 0.2s, color 0.2s; } .ds-btn-secondary:hover { background: var(--ink, #1a1410); color: var(--paper, #f6efe0); } .ds-btn-secondary:focus-visible { outline: 3px solid var(--hazard, #ffc21a); outline-offset: 3px; }"
+    },
+    {
+      "name": "Add to Cart (compact)",
+      "kind": "button",
+      "refersTo": "button-add",
+      "description": "Compact hazard button with plus icon in every cover card's action row, opposite the price.",
+      "html": "<button class=\"ds-btn-add\" type=\"button\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"/><path d=\"M12 5v14\"/></svg>ใส่ตะกร้า</button>",
+      "css": ".ds-btn-add { display: inline-flex; align-items: center; gap: 6px; min-height: 42px; padding: 8px 14px; border-radius: 6px; border: 2px solid var(--hazard-ink, #17120c); background: var(--hazard, #ffc21a); color: var(--hazard-ink, #17120c); font-family: var(--f-body, 'Bai Jamjuree'), var(--f-heading, Kanit), sans-serif; font-weight: 700; font-size: 14px; cursor: pointer; transition: transform 0.2s var(--ease-out, cubic-bezier(0.16, 1, 0.3, 1)), background-color 0.2s; } .ds-btn-add:hover { transform: translateY(-1px); background: repeating-linear-gradient(-45deg, transparent 0 8px, rgb(23 18 12 / 0.1) 8px 16px), var(--hazard, #ffc21a); } .ds-btn-add:active { transform: translateY(1px); } .ds-btn-add:focus-visible { outline: 3px solid var(--hazard, #ffc21a); outline-offset: 3px; }"
+    },
+    {
+      "name": "World Navigation",
+      "kind": "nav",
+      "refersTo": "nav-chip",
+      "description": "Sticky night header: black-weight wordmark, accent-dotted world chips, hazard cart pill with count badge.",
+      "html": "<header class=\"ds-header\"><a class=\"ds-brand\" href=\"#\">MITI</a><nav class=\"ds-nav\"><a href=\"#\" style=\"--dot:#ff6a1f\" aria-current=\"location\">แกดเจ็ต</a><a href=\"#\" style=\"--dot:#ffd166\">แฟชั่น</a><a href=\"#\" style=\"--dot:#1fb5a8\">บ้าน</a><a href=\"#\" style=\"--dot:#ff4f7b\">อาหาร</a></nav><button class=\"ds-cart\" type=\"button\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z\"/><path d=\"M3 6h18\"/><path d=\"M16 10a4 4 0 0 1-8 0\"/></svg><span>ตะกร้า</span><span class=\"ds-badge\">2</span></button></header>",
+      "css": ".ds-header { display: flex; align-items: center; gap: 28px; height: 64px; padding: 0 24px; background: rgb(23 18 12 / 0.9); border-bottom: 1px solid rgb(255 246 230 / 0.12); } .ds-brand { font-family: var(--f-display, Unbounded), var(--f-heading, Kanit), sans-serif; font-weight: 900; font-size: 22px; letter-spacing: 0.02em; color: var(--paper, #f6efe0); text-decoration: none; } .ds-nav { display: flex; gap: 4px; margin-right: auto; } .ds-nav a { padding: 8px 14px; border-radius: 999px; font-family: var(--f-body, 'Bai Jamjuree'), var(--f-heading, Kanit), sans-serif; font-weight: 600; font-size: 15px; color: rgb(255 246 230 / 0.78); text-decoration: none; transition: color 0.2s, background-color 0.2s; } .ds-nav a::before { content: ''; display: inline-block; width: 8px; height: 8px; margin-right: 8px; border-radius: 50%; background: var(--dot); vertical-align: 1px; } .ds-nav a:hover { color: var(--paper, #f6efe0); background: rgb(255 246 230 / 0.08); } .ds-nav a[aria-current] { color: var(--hazard-ink, #17120c); background: var(--paper, #f6efe0); } .ds-nav a:focus-visible, .ds-cart:focus-visible { outline: 3px solid var(--hazard, #ffc21a); outline-offset: 3px; } .ds-cart { display: inline-flex; align-items: center; gap: 8px; height: 42px; padding: 0 8px 0 16px; border-radius: 999px; border: 2px solid var(--hazard-ink, #17120c); background: var(--hazard, #ffc21a); color: var(--hazard-ink, #17120c); font-family: var(--f-body, 'Bai Jamjuree'), var(--f-heading, Kanit), sans-serif; font-weight: 700; font-size: 15px; cursor: pointer; } .ds-badge { display: inline-grid; place-items: center; min-width: 28px; height: 28px; padding: 0 7px; border-radius: 999px; background: var(--hazard-ink, #17120c); color: var(--hazard, #ffc21a); font-family: var(--f-display, Unbounded), var(--f-heading, Kanit), sans-serif; font-size: 12px; font-weight: 800; font-variant-numeric: tabular-nums; }"
+    },
+    {
+      "name": "Cover Card",
+      "kind": "card",
+      "refersTo": "cover-card",
+      "description": "Signature product card as a small paperback: world sky, rising planet, art, tilted price sticker, paper back with price and add-to-cart.",
+      "html": "<article class=\"ds-cover\" style=\"--c-a:#04262c;--c-b:#0d6b67;--c-c:#ff9a3c;--c-accent:#ff6a1f;--c-on:#1a0d04;--c-ink:#0b5c58\"><div class=\"ds-cover-sky\"><span class=\"ds-cover-code\">SF·01</span><svg class=\"ds-cover-art\" viewBox=\"0 0 200 200\" aria-hidden=\"true\"><ellipse cx=\"100\" cy=\"176\" rx=\"56\" ry=\"8\" fill=\"#000\" opacity=\".25\"/><path d=\"M46 112 C46 52 154 52 154 112\" fill=\"none\" stroke=\"#ffd9a8\" stroke-width=\"13\" stroke-linecap=\"round\"/><rect x=\"30\" y=\"98\" width=\"38\" height=\"58\" rx=\"17\" fill=\"#ff6a1f\"/><rect x=\"132\" y=\"98\" width=\"38\" height=\"58\" rx=\"17\" fill=\"#ff6a1f\"/><rect x=\"44\" y=\"106\" width=\"16\" height=\"42\" rx=\"8\" fill=\"#fff1e0\"/><rect x=\"140\" y=\"106\" width=\"16\" height=\"42\" rx=\"8\" fill=\"#fff1e0\"/></svg><span class=\"ds-sticker\">฿2,490</span></div><div class=\"ds-cover-body\"><span class=\"ds-cover-name\">หูฟังครอบหูไร้สาย</span><span class=\"ds-cover-model\">NOVA-7</span><span class=\"ds-cover-summary\">ตัดเสียงรบกวน ฟังต่อเนื่อง 40 ชั่วโมง</span></div><div class=\"ds-cover-actions\"><span class=\"ds-cover-price\">฿2,490</span><button class=\"ds-cover-add\" type=\"button\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"/><path d=\"M12 5v14\"/></svg>ใส่ตะกร้า</button></div></article>",
+      "css": ".ds-cover { width: 250px; display: flex; flex-direction: column; border-radius: 12px; background: var(--paper, #f6efe0); color: var(--ink, #1a1410); box-shadow: var(--lift, 0 22px 44px -22px rgb(12 4 24 / 0.6), 0 6px 14px -6px rgb(12 4 24 / 0.35)); overflow: hidden; transition: transform 0.35s var(--ease-out, cubic-bezier(0.16, 1, 0.3, 1)), box-shadow 0.35s var(--ease-out, cubic-bezier(0.16, 1, 0.3, 1)); } .ds-cover:hover { transform: translateY(-6px) rotate(-0.4deg); box-shadow: var(--lift-hi, 0 30px 60px -24px rgb(12 4 24 / 0.7), 0 10px 20px -8px rgb(12 4 24 / 0.4)); } .ds-cover-sky { position: relative; aspect-ratio: 5 / 5.2; overflow: hidden; background: radial-gradient(70% 45% at 50% 108%, color-mix(in srgb, var(--c-c) 80%, #fff) 0%, transparent 70%), linear-gradient(180deg, var(--c-a) 0%, var(--c-b) 64%, var(--c-c) 100%); } .ds-cover-sky::before { content: ''; position: absolute; width: 72%; aspect-ratio: 1; left: 14%; top: 14%; border-radius: 50%; background: radial-gradient(circle at 35% 30%, rgb(255 255 255 / 0.32), rgb(255 255 255 / 0.04) 62%, transparent 70%); } .ds-cover-art { position: absolute; left: 10%; bottom: 4%; width: 80%; height: 80%; transition: transform 0.45s var(--ease-out, cubic-bezier(0.16, 1, 0.3, 1)); } .ds-cover:hover .ds-cover-art { transform: translateY(-6px) scale(1.04); } .ds-cover-code { position: absolute; left: 12px; top: 10px; font-family: var(--f-display, Unbounded), var(--f-heading, Kanit), sans-serif; font-size: 11px; font-weight: 800; letter-spacing: 0.06em; color: rgb(255 246 230 / 0.9); } .ds-sticker { position: absolute; right: 10px; bottom: 10px; display: grid; place-items: center; width: 62px; aspect-ratio: 1; border-radius: 50%; background: var(--c-accent); color: var(--c-on); font-family: var(--f-display, Unbounded), var(--f-heading, Kanit), sans-serif; font-weight: 800; font-size: 12px; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; transform: rotate(-11deg); box-shadow: 0 8px 16px -8px rgb(0 0 0 / 0.55), inset 0 0 0 3px rgb(255 255 255 / 0.35); } .ds-cover-body { display: flex; flex-direction: column; gap: 2px; padding: 14px 16px 6px; } .ds-cover-name { font-family: var(--f-heading, Kanit), sans-serif; font-weight: 600; font-size: 18px; line-height: 1.4; } .ds-cover-model { font-family: var(--f-display, Unbounded), var(--f-heading, Kanit), sans-serif; font-size: 11px; font-weight: 800; letter-spacing: 0.05em; color: var(--c-ink); } .ds-cover-summary { margin-top: 4px; font-family: var(--f-body, 'Bai Jamjuree'), var(--f-heading, Kanit), sans-serif; font-size: 14px; line-height: 1.6; color: var(--ink-2, #4b3e31); } .ds-cover-actions { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 10px 16px 16px; } .ds-cover-price { font-family: var(--f-display, Unbounded), var(--f-heading, Kanit), sans-serif; font-weight: 800; font-size: 16px; font-variant-numeric: tabular-nums; } .ds-cover-add { display: inline-flex; align-items: center; gap: 6px; min-height: 42px; padding: 8px 14px; border-radius: 6px; border: 2px solid var(--hazard-ink, #17120c); background: var(--hazard, #ffc21a); color: var(--hazard-ink, #17120c); font-family: var(--f-body, 'Bai Jamjuree'), var(--f-heading, Kanit), sans-serif; font-weight: 700; font-size: 14px; cursor: pointer; transition: transform 0.2s var(--ease-out, cubic-bezier(0.16, 1, 0.3, 1)); } .ds-cover-add:hover { transform: translateY(-1px); background: repeating-linear-gradient(-45deg, transparent 0 8px, rgb(23 18 12 / 0.1) 8px 16px), var(--hazard, #ffc21a); } .ds-cover-add:focus-visible { outline: 3px solid var(--hazard, #ffc21a); outline-offset: 3px; }"
+    },
+    {
+      "name": "Paper Plate (World Intro)",
+      "kind": "card",
+      "refersTo": "paper-plate",
+      "description": "Toothed back-cover paper panel with accent corner tab and slanted Thai heading; the reading surface over the sky.",
+      "html": "<div class=\"ds-plate\" style=\"--c-ink:#0b5c58;--c-accent:#ff6a1f;--c-on:#1a0d04\"><span class=\"ds-tab\">SF·01</span><h2 class=\"ds-plate-h\">โลกแกดเจ็ต<span>เสียง เวลา และภาพ</span></h2><p class=\"ds-plate-p\">หูฟัง นาฬิกา ลำโพง และอุปกรณ์ที่อยู่กับคุณทั้งวัน ออกแบบให้ทนและใช้ง่าย</p><p class=\"ds-plate-count\">5 สินค้าในโลกนี้</p></div>",
+      "css": ".ds-plate { position: relative; max-width: 360px; padding: 30px 28px 26px; border-radius: 18px; background: var(--tooth, none), var(--paper, #f6efe0); color: var(--ink, #1a1410); box-shadow: var(--lift, 0 22px 44px -22px rgb(12 4 24 / 0.6), 0 6px 14px -6px rgb(12 4 24 / 0.35)); overflow: hidden; } .ds-tab { position: absolute; top: 0; right: 0; padding: 6px 12px 6px 14px; border-radius: 0 0 0 12px; background: var(--c-accent); color: var(--c-on); font-family: var(--f-display, Unbounded), var(--f-heading, Kanit), sans-serif; font-size: 12px; font-weight: 800; } .ds-plate-h { margin: 10px 0 0; font-family: var(--f-heading, Kanit), sans-serif; font-style: italic; font-weight: 700; font-size: 36px; line-height: 1.35; } .ds-plate-h span { display: block; font-size: 0.62em; font-weight: 600; color: var(--c-ink); } .ds-plate-p { margin: 14px 0 0; font-family: var(--f-body, 'Bai Jamjuree'), var(--f-heading, Kanit), sans-serif; font-size: 16px; line-height: 1.7; color: var(--ink-2, #4b3e31); } .ds-plate-count { margin: 18px 0 0; padding-top: 14px; border-top: 1px dashed rgb(26 20 16 / 0.25); font-family: var(--f-body, 'Bai Jamjuree'), var(--f-heading, Kanit), sans-serif; font-weight: 600; font-size: 14px; color: var(--ink-3, #6a5b4b); }"
+    },
+    {
+      "name": "Series Index (Night Panel)",
+      "kind": "custom",
+      "refersTo": "night-panel",
+      "description": "Dark index of the four worlds: sky-gradient spine, accent series code, title, count, dashed cream dividers.",
+      "html": "<nav class=\"ds-series\"><p class=\"ds-series-t\">4 โลกที่รออยู่หลังประตูวาร์ป</p><a href=\"#\" style=\"--c-a:#04262c;--c-b:#0d6b67;--c-c:#ff9a3c;--c-accent:#ff6a1f\"><span class=\"ds-spine\"></span><span class=\"ds-code\">SF·01</span><span>โลกแกดเจ็ต</span><span class=\"ds-n\">5 ชิ้น</span></a><a href=\"#\" style=\"--c-a:#2c0631;--c-b:#9c2266;--c-c:#ffb0c4;--c-accent:#ffd166\"><span class=\"ds-spine\"></span><span class=\"ds-code\">SF·02</span><span>โลกแฟชั่นและความงาม</span><span class=\"ds-n\">5 ชิ้น</span></a></nav>",
+      "css": ".ds-series { max-width: 420px; padding: 18px 18px 12px; border-radius: 18px; background: rgb(23 18 12 / 0.86); box-shadow: var(--lift, 0 22px 44px -22px rgb(12 4 24 / 0.6), 0 6px 14px -6px rgb(12 4 24 / 0.35)); font-family: var(--f-body, 'Bai Jamjuree'), var(--f-heading, Kanit), sans-serif; } .ds-series-t { margin: 0 0 8px; font-weight: 600; font-size: 15px; color: var(--paper, #f6efe0); } .ds-series a { display: grid; grid-template-columns: 10px 64px 1fr auto; align-items: center; gap: 12px; padding: 10px 4px; border-top: 1px dashed rgb(255 246 230 / 0.18); color: var(--paper, #f6efe0); text-decoration: none; font-weight: 600; font-size: 15px; transition: background-color 0.2s; } .ds-series a:first-of-type { border-top: 0; } .ds-series a:hover { background: rgb(255 246 230 / 0.06); } .ds-series a:focus-visible { outline: 3px solid var(--hazard, #ffc21a); outline-offset: 3px; } .ds-spine { width: 10px; height: 30px; border-radius: 3px; background: linear-gradient(180deg, var(--c-a), var(--c-b), var(--c-c)); box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.25); } .ds-code { font-family: var(--f-display, Unbounded), var(--f-heading, Kanit), sans-serif; font-size: 12px; font-weight: 800; color: var(--c-accent); } .ds-n { font-size: 13px; font-weight: 400; color: rgb(255 246 230 / 0.72); }"
+    },
+    {
+      "name": "Quantity Stepper",
+      "kind": "input",
+      "refersTo": "qty-stepper",
+      "description": "Ink pill with minus/plus icon buttons and a stamped tabular count.",
+      "html": "<div class=\"ds-paper-bg\"><span class=\"ds-qty\" role=\"group\" aria-label=\"จำนวน\"><button type=\"button\" aria-label=\"ลดจำนวน\" disabled><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"><path d=\"M5 12h14\"/></svg></button><output>1</output><button type=\"button\" aria-label=\"เพิ่มจำนวน\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"><path d=\"M5 12h14\"/><path d=\"M12 5v14\"/></svg></button></span></div>",
+      "css": ".ds-paper-bg { padding: 20px; background: var(--paper, #f6efe0); border-radius: 18px; } .ds-qty { display: inline-flex; align-items: center; border: 1.5px solid var(--ink, #1a1410); border-radius: 999px; overflow: hidden; } .ds-qty button { display: grid; place-items: center; width: 40px; height: 40px; border: 0; background: transparent; color: var(--ink, #1a1410); cursor: pointer; } .ds-qty button:hover:not(:disabled) { background: var(--paper-deep, #ebdfc4); } .ds-qty button:focus-visible { outline: 3px solid var(--hazard, #ffc21a); outline-offset: 3px; outline-offset: -3px; } .ds-qty button:disabled { color: var(--ink-3, #6a5b4b); opacity: 0.45; cursor: not-allowed; } .ds-qty output { min-width: 34px; text-align: center; font-family: var(--f-display, Unbounded), var(--f-heading, Kanit), sans-serif; font-weight: 800; font-size: 14px; font-variant-numeric: tabular-nums; color: var(--ink, #1a1410); }"
+    },
+    {
+      "name": "Cargo Manifest Line",
+      "kind": "custom",
+      "refersTo": "cart-drawer",
+      "description": "Cart drawer line on paper behind the hazard-striped drawer edge: manifest number, sky thumbnail, name, tilted series stamp in the world ink, line price.",
+      "html": "<div class=\"ds-drawer\"><div class=\"ds-line\"><span class=\"ds-no\">01</span><span class=\"ds-thumb\" style=\"--c-b:#0d6b67;--c-c:#ff9a3c\"></span><span class=\"ds-info\"><span class=\"ds-name\">หูฟังครอบหูไร้สาย</span><span class=\"ds-model\">NOVA-7<span class=\"ds-stamp\" style=\"color:#0b5c58\">SF·01</span></span></span><span class=\"ds-price\">฿2,490</span></div></div>",
+      "css": ".ds-drawer { max-width: 420px; padding: 4px 20px 4px 24px; background: var(--paper, #f6efe0); color: var(--ink, #1a1410); border-left: 6px solid transparent; border-image: repeating-linear-gradient(-45deg, var(--hazard, #ffc21a) 0 10px, var(--hazard-ink, #17120c) 10px 20px) 6; font-family: var(--f-body, 'Bai Jamjuree'), var(--f-heading, Kanit), sans-serif; } .ds-line { display: grid; grid-template-columns: 26px 64px 1fr auto; gap: 14px; padding: 16px 0; border-bottom: 1px dashed rgb(26 20 16 / 0.25); } .ds-no { padding-top: 2px; font-family: var(--f-display, Unbounded), var(--f-heading, Kanit), sans-serif; font-size: 12px; font-weight: 800; color: var(--ink-3, #6a5b4b); font-variant-numeric: tabular-nums; } .ds-thumb { width: 64px; height: 64px; border-radius: 6px; background: linear-gradient(180deg, var(--c-b), var(--c-c)); } .ds-info { display: flex; flex-direction: column; gap: 2px; min-width: 0; } .ds-name { font-weight: 600; line-height: 1.4; } .ds-model { font-size: 12.5px; color: var(--ink-3, #6a5b4b); } .ds-stamp { display: inline-block; margin-left: 6px; padding: 0 6px; border: 1.5px solid currentColor; border-radius: 4px; font-family: var(--f-display, Unbounded), var(--f-heading, Kanit), sans-serif; font-size: 10px; font-weight: 800; line-height: 1.6; transform: rotate(-4deg); } .ds-price { font-family: var(--f-display, Unbounded), var(--f-heading, Kanit), sans-serif; font-weight: 800; font-size: 14px; font-variant-numeric: tabular-nums; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Paperback Spinner Rack",
+    "overview": "MITI is a rack of 1970s sci-fi paperbacks. Each product category is one book in the series (SF·01 to SF·04), and each book has its own airbrushed cover sky. The visitor flies through yellow-and-black hazard-striped warp rings from one cover to the next. Wherever they stop to read or shop, the content sits on cream, toothed back-cover paper with warm ink, so a dramatic sky never costs legibility. The page is loud on the cover and calm in the copy.\n\nThe page is dense where the products are and open where the journey is. Hero and travel spacers give over the whole viewport to the sky, the WebGL set pieces and colossal Latin numerals. World sections pack a sticky paper intro beside a shelf of small cover cards. Material is the whole idea: smooth airbrushed gradients and soft halos in the sky, matte paper with fine grain in the panels, and hazard livery wherever something acts or moves you. Motion happens between worlds. While the visitor reads, the scene holds still, and it can be paused at any time.\n\nThe world rejects the dark page with a neon ring. Skies are lit, saturated gradients with a warm horizon, never a flat black field with a glowing outline.",
+    "keyCharacteristics": [
+      "Three-stop airbrushed sky per world (top, mid, horizon), repainted across the whole page as the visitor passes each warp ring.",
+      "Cream paper panels with fractal \"tooth\" grain, warm ink text and long soft violet-black lift shadows.",
+      "Yellow/black hazard stripe as the action and travel material: buttons, cart, portal rings, route rail, cart-drawer edge.",
+      "Black-weight extended Latin (Unbounded) for the wordmark and chapter numbers; slanted heavy Thai (Kanit italic) for headings.",
+      "Round, tilted price stickers in the world's accent colour.",
+      "Paperback vocabulary carried into the UI: series codes, spines, corner tabs, a cargo-manifest cart, dashed rules."
+    ],
+    "rules": [
+      {
+        "name": "The One Book, One Sky Rule",
+        "body": "A product always appears on its own world's three-stop sky, and its sticker uses its own world's accent. Pass the world through `--c-a / --c-b / --c-c / --c-accent / --c-on / --c-ink` and never mix two worlds' skies on one surface. The featured panel on the cover follows the same contract, reading its world (tech) through these variables.",
+        "section": "colors"
+      },
+      {
+        "name": "The Sky Never Speaks Small Rule",
+        "body": "Sky mid-tones and horizons paint surfaces only. Small text on paper in a world's colour always uses that world's ink (`--c-ink`), never `--c-b`.",
+        "section": "colors"
+      },
+      {
+        "name": "The Hazard Is The Verb Rule",
+        "body": "Hazard yellow on hazard ink means \"act here\" or \"travel here\". It belongs to buttons, the cart, focus, portals and the route. A world accent never stands in for the add-to-cart action.",
+        "section": "colors"
+      },
+      {
+        "name": "The Paper Under Prose Rule",
+        "body": "Running text sits on paper in ink. Only short lines go directly on the sky: the wordmark, Thai heading lines, the hero blurb and travel captions, in cream with a soft dark text-shadow. Below 760px even the hero blurb moves onto a paper chip.",
+        "section": "colors"
+      },
+      {
+        "name": "The Latin Shouts, Thai Leans Rule",
+        "body": "Unbounded 900 is only for the Latin wordmark and chapter numerals. Thai headings are always Kanit italic 600–700 and are never set in Unbounded.",
+        "section": "typography"
+      },
+      {
+        "name": "The 1.35 Floor Rule",
+        "body": "Every heading that can hold Thai keeps line-height ≥ 1.35 so stacked marks never collide. Only the Latin-only wordmark (0.84) and numerals (0.8) go tighter.",
+        "section": "typography"
+      },
+      {
+        "name": "The Stamped Figure Rule",
+        "body": "Every price, count and code is Unbounded 800 with `font-variant-numeric: tabular-nums`, so figures line up and never reflow as quantities change.",
+        "section": "typography"
+      },
+      {
+        "name": "The Still While Reading Rule",
+        "body": "Spectacle lives in the travel spacers and on the cover. World sections hold the scene still so the shelf reads like an ordinary shop, and every product reachable in the journey is in the plain shelf grid.",
+        "section": "layout"
+      },
+      {
+        "name": "The Airbrush, Never Ink-Line Rule",
+        "body": "Depth comes from soft gradients, halos and long diffuse shadows. Sky elements have no hard rims or outline glows, and no shadow is offset without blur.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Lift On Approach Rule",
+        "body": "Paper rests at Lift. Pointer approach raises a card 6px with a -0.4° tilt and deepens the shadow to Lift High, eased on `cubic-bezier(0.16, 1, 0.3, 1)`.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** pass each product's world into its surface through `--c-a / --c-b / --c-c / --c-accent / --c-on / --c-ink` so its sky, sticker, code and on-paper text all come from one world.",
+      "**Do** set anything longer than one sentence on toothed paper (`#f6efe0` plus tooth grain) in warm ink, and lift it with the Lift shadow.",
+      "**Do** use hazard yellow on hazard ink, with a 2px ink border, for every add-to-cart and cart control, and keep price and add-to-cart together in the same row.",
+      "**Do** set prices, counts and codes in Unbounded 800 with tabular numerals.",
+      "**Do** keep Thai-capable headings at line-height ≥ 1.35, set in Kanit italic 600–700.",
+      "**Do** ease UI motion on `cubic-bezier(0.16, 1, 0.3, 1)` and honour both `prefers-reduced-motion` and the pause toggle, which stop all animation.",
+      "**Do** paint new sky elements as airbrush: graded discs, soft halos, edge-masked nebula banks."
+    ],
+    "donts": [
+      "**Don't** build the dark-page-plus-neon-ring storefront: no flat black field, no glowing outline rings, no neon-on-black accents.",
+      "**Don't** set running paragraphs directly on the sky. Only the wordmark, heading lines, the short hero blurb and travel captions sit there, with a soft dark text-shadow.",
+      "**Don't** use Unbounded for Thai text, or set Thai headings tighter than 1.35.",
+      "**Don't** use world accents or sky colours for the add-to-cart action. Hazard is the only action colour.",
+      "**Don't** use hard, unblurred offset shadows or hard-rimmed suns and planets.",
+      "**Don't** put a label above a heading. Series codes live in the corner tab or after the product name, never as a heading's eyebrow.",
+      "**Don't** set small text on paper in a world's sky mid-tone or horizon. Use the world's ink (`--c-ink`).",
+      "**Don't** use glyph characters as icons. Icons are stroked SVG (2–2.5 stroke) at 14–20px."
+    ]
+  }
+}
